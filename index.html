@@ -1,133 +1,239 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" dir="ltr">
 <head>
-  <link rel="icon" href="img/lisanalhal.jpg">
-  <title>Jara’id: A Chronology Of Arabic Periodicals (1800-1929)</title>
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
-  <link rel="stylesheet" href="css/teiIndex.css">
-    <link rel="stylesheet" href="css/jaraidLanding.css">
-  <script src="js/bootstrap.bundle.js"></script>
-  <script src="js/CETEI.js"></script>
-  <script src="js/behaviors.js">></script>
-    <script src="js/jaraidLanding.js"></script>
-  <script>
-    let c = new CETEI();
-    c.addBehaviors(behaviors);
-    c.getHTML5('https://projectjaraid.github.io/jaraid_source/tei/jaraid_master.TEIP5.xml', function(data) {
-      document.getElementsByTagName("body")[0].appendChild(data);
-            if (window.jaraidLandingEnhance) { window.jaraidLandingEnhance(); }
-    });</script>
-
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-
-  <!-- Bootstrap core CSS -->
-  <link href="css/bootstrap.css" rel="stylesheet">
-
-  <style>
-    .bd-placeholder-img {
-      font-size: 1.125rem;
-      text-anchor: middle;
-      -webkit-user-select: none;
-      -moz-user-select: none;
-      -ms-user-select: none;
-      user-select: none;
-    }
-
-    @media (min-width: 768px) {
-      .bd-placeholder-img-lg {
-        font-size: 3.5rem;
-      }
-      .navbar-nav {
-        font-size: 1.5rem;
-      }
-    }
-  </style>
-
+<meta charset="utf-8">
+<title>Jarāʾid: A Chronology of Arabic Periodicals (1800–1929)</title>
+<link rel="icon" href="img/lisanalhal.jpg">
+<meta name="description" content="Jarāʾid: a searchable chronology of more than 3,000 Arabic periodicals published between 1799 and 1929, with dates, places, editors, holding institutions and titles in Arabic and Latin script. In English and Arabic.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Gentium+Plus:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15131c);--ink:light-dark(#1c1726,#f1ecee);--soft:light-dark(#5f5668,#b3a9b8);--tint:light-dark(#f7cfc9,#4a2733);--tint2:light-dark(#fdf0ee,#231b27);--line:light-dark(#dccfd2,#40354a);--act:light-dark(#1d3fae,#a9bdff);--on:light-dark(#fff,#15131c);--land:light-dark(#fff,#2c2230);--deep:light-dark(#3b1d2a,#f7cfc9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Gentium Plus",Amiri,"Noto Serif",serif;overflow-x:clip}
+[lang=ar],html[lang=ar] body{font-family:Amiri,"Gentium Plus",serif}html[lang=ar] body{font-size:18px}
+a{color:var(--act)}button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--act);outline-offset:2px}[hidden]{display:none!important}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border:1px solid var(--act);border-radius:4px;background:none;color:var(--act);text-decoration:none}
+.btn[aria-pressed=true],.btn.on{background:var(--act);color:var(--on)}
+.sm{font-size:15px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.intro{border:0;margin-top:8px}.intro>summary{cursor:pointer;list-style:none;padding:18px 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}.intro>summary::-webkit-details-marker{display:none}.intro>summary h2{margin:0;display:inline-flex;align-items:center;gap:10px}.intro>summary h2::before{content:"";width:.5em;height:.5em;border:solid var(--act);border-width:0 2px 2px 0;transform:rotate(-45deg);transition:transform .2s}html[dir=rtl] .intro>summary h2::before{transform:rotate(135deg)}.intro[open]>summary h2::before{transform:rotate(45deg)}.intro>summary span{color:var(--soft);font-size:16px}.intro[open]>summary span{display:none}.intro>summary:hover h2{color:var(--act)}.intro>summary:focus-visible{outline:2px solid var(--act);outline-offset:4px}
+html[dir=rtl] .rnote{font-style:normal}.rnote{background:var(--tint);border-inline-start:4px solid var(--act);padding:12px 16px;margin:0 0 24px;font-style:italic;border-radius:3px}
+</style>
 </head>
-<body id="home">
-<h1 id="h1">Jara’id: A Chronology of Arabic Periodicals (1800-1929)</h1>
-  <nav class="navbar navbar-expand-lg navbar-light bg-light rounded">
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExample10" aria-controls="navbarsExample10" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+<body>
+<style>
+.site{background:var(--tint);position:relative;overflow:hidden}
+.site::before{content:"";position:absolute;inset:0 0 47px auto;width:min(62%,780px);background:url(img/alquds.webp) right 18% / cover no-repeat;mix-blend-mode:multiply;opacity:.5;-webkit-mask-image:linear-gradient(to right,transparent,#000 45%);mask-image:linear-gradient(to right,transparent,#000 45%)}
+html[dir=rtl] .site::before{inset:0 auto 47px 0;-webkit-mask-image:linear-gradient(to left,transparent,#000 45%);mask-image:linear-gradient(to left,transparent,#000 45%)}
+:root[data-theme=dark] .site::before{opacity:.16;mix-blend-mode:luminosity}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .site::before{opacity:.16;mix-blend-mode:luminosity}}
+.brand{position:relative;display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;padding-block:22px 10px}
+.brand a.t{color:inherit;text-decoration:none}.brand h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0}.brand p{margin:2px 0 0;font-size:19px}
+.brand div{flex:1 1 280px}
+.menu{position:relative;display:flex;overflow-x:auto;gap:2px;border-top:1px solid color-mix(in srgb,var(--deep) 25%,transparent)}
+.menu a{flex:none;padding:12px 14px;min-height:46px;color:var(--deep);text-decoration:none;font-size:18px}.menu a[aria-current]{font-weight:700;box-shadow:inset 0 -3px var(--deep)}
+#lang{background:var(--bg)}
+</style>
+<header class="site"><div class="in">
+<div class="brand"><div><a class="t" href="#home"><h1 id="ttl">Jarāʾid</h1></a><p data-t="sub2">A Chronology of Arabic Periodicals (1800–1929)</p></div><button class="btn" id="lang" lang="ar">العربية</button></div>
+<nav class="menu" id="menu" aria-label="Site"></nav>
+</div></header>
 
-    <div class="collapse navbar-collapse justify-content-md-center" id="navbarsExample10">
-      <ul class="navbar-nav">
-        <li class="nav-item active">
-          <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="pages/chrono.html">Chronology</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="pages/indexes.html">Indexes</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="pages/viso.html">Visualizations</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="pages/abbrev.html">Abbreviations</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="pages/biblio.html">Bibliography</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="pages/remarks.html">Remarks</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="pages/copyri.html">Copyright</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link lang-toggle" href="ar/index.html">ع</a>
-        </li>
-      </ul>
-    </div>
-  </nav>
+<style>
+.ih{background:var(--tint2);border-bottom:1px solid var(--line)}
+.find{display:flex;gap:10px;padding-top:16px}.find input{flex:1;height:54px;font-size:20px;padding-inline:16px;border:2px solid var(--ink);border-radius:4px;background:var(--bg)}
+#yrs{display:block;width:100%;height:140px;margin-top:10px;touch-action:pan-y;cursor:crosshair}
+.yr{display:flex;gap:8px 12px;flex-wrap:wrap;align-items:center;padding-block:4px 10px}.yr input{width:88px;height:44px;padding-inline:10px;border:1px solid var(--ink);border-radius:4px;background:var(--bg);font-size:16px}
+#nav{display:flex;overflow-x:auto;gap:4px}#nav a{flex:none;padding:10px 16px;min-height:46px;color:inherit;text-decoration:none;border-radius:4px 4px 0 0}#nav a[aria-current]{background:var(--bg);font-weight:700;border:1px solid var(--line);border-bottom-color:var(--bg);margin-bottom:-1px}
+</style>
+<div class="ih" id="ih" hidden><div class="in">
+<div id="tools"><div class="find" role="search"><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Title, editor, place or year" aria-label="Search"><button class="btn on" id="reset" data-t="clear">Clear</button></div>
+<svg id="yrs" role="img" aria-label="New periodicals per year"></svg>
+<div class="yr"><label for="y0" data-t="from">First issue from</label><input id="y0" type="number" min="1799" max="1929" placeholder="1799"><label for="y1" data-t="to">to</label><input id="y1" type="number" min="1799" max="1929" placeholder="1929"><span class="sm" data-t="drag">Drag across the bars to choose years.</span></div></div>
+<nav id="nav" aria-label="Indexes"></nav>
+</div></div>
 
-<div id="jaraidQuickStart">
-  <h2>Start here</h2>
-  <p class="jaraid-lede">Jara’id is a searchable database of more than 3,300 Arabic periodicals published between 1800 and 1929, with dates, places of publication, editors, holding institutions, and both English and Arabic listings.</p>
-  <div class="jaraid-cta-row">
-    <a class="jaraid-cta" href="pages/chrono.html">Browse the Chronology</a>
-    <a class="jaraid-cta" href="ar/index.html">الموقع العربي</a>
-    <a class="jaraid-cta secondary" href="pages/indexes.html">Browse by Place / Institution</a>
-    <a class="jaraid-cta secondary" href="pages/viso.html">Visualizations</a>
-  </div>
-  <h3>How to use this database</h3>
-  <ul class="jaraid-howto">
-    <li>Use the search box on the Chronology page to look up a title, place, editor, or comment.</li>
-    <li>Filter by year range, place of publication, holding institution, or language, and click any column heading to sort.</li>
-    <li>Use "Jump to year" or the year-range fields to move quickly through the timeline.</li>
-    <li>Each entry is collapsed to its title, place, and dates by default - click the [+] beside a row (or "Expand all rows") to see owners, comments, sources, and holdings.</li>
-  </ul>
-</div>
+<style>
+main{padding-block:24px 64px}#load{padding-block:40px}
+.hero{max-width:760px;padding-block:12px 28px}
+.hero h2{font-size:clamp(32px,4.5vw,46px);line-height:1.08;margin:0 0 12px}.hero .lede{font-size:20px;margin:0 0 18px;max-width:52ch}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:16px 24px;margin:0 0 20px}.big b{display:block;font-size:34px;line-height:1.1;color:var(--act)}.big span{font-size:15px;color:var(--soft)}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.hero figure{margin:0}.hero img{display:block;width:100%;height:auto;border-radius:3px;box-shadow:0 1px 0 var(--line),0 10px 30px -12px rgba(60,30,20,.45)}
+.hero figcaption{font-size:15px;color:var(--soft);margin-top:8px}
+.how{background:var(--tint2);border-radius:4px;padding:16px 20px;margin-block:8px 28px}.how h3{margin:0 0 6px;font-size:20px}.how ol{margin:0;padding-inline-start:22px}.how li{padding-block:2px}
+.cred{text-align:center;border-block:1px solid var(--line);padding-block:20px;margin-block:10px 28px}.cred h2{margin:0;font-size:28px}.cred h3{margin:2px 0 10px;font-size:20px;font-weight:400}.cred p{max-width:78ch;margin:6px auto;font-size:16px}
+.prose{max-width:72ch}.prose h2{font-size:30px;line-height:1.15;margin:8px 0 10px}.prose h3{font-size:22px;margin:28px 0 6px}.prose h4{font-size:19px;margin:20px 0 4px}.prose p{margin:0 0 12px}
+.toc{display:flex;flex-wrap:wrap;gap:4px 18px;margin-bottom:12px}
+.note{border-inline-start:4px solid var(--tint);padding:8px 14px;background:var(--tint2);margin-block:16px}
 
-
-<div>
-  <table>
-  </table>
-</div>
-
-
+</style>
+<main class="in">
+<section id="pgHome" hidden></section>
+<section id="pgPage" hidden class="prose"></section>
+<p id="load" role="status" hidden>Loading the periodicals…</p>
+<style>
+#chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}#chips:empty{display:none}#chips button{min-height:44px;border:0;border-radius:22px;background:var(--tint);padding-inline:16px}
+.two{display:grid;grid-template-columns:250px minmax(0,1fr);gap:36px}
+.two aside h3{font-size:17px;margin:20px 0 4px}.two aside div:first-child h3{margin-top:0}
+.fx{display:flex;width:100%;min-height:36px;align-items:center;gap:8px;border:0;background:none;padding:2px 8px;text-align:start;border-radius:4px}.fx span:first-child{flex:1}.fx span:last-child{color:var(--soft);font-variant-numeric:tabular-nums}.fx:hover{background:var(--tint2)}.fx[aria-pressed=true]{background:var(--act);color:var(--on)}.fx[aria-pressed=true] span{color:inherit}
+.bar{display:flex;gap:10px 18px;align-items:center;flex-wrap:wrap;margin-bottom:6px}.bar h2{margin:0;font-size:25px;flex:1 1 200px}.bar select{height:44px;padding-inline:10px;border:1px solid var(--line);border-radius:4px;background:var(--bg);font-size:16px}
+table{border-collapse:collapse;width:100%}th{text-align:start;font-size:15px;color:var(--soft);font-weight:400;padding:6px 14px 6px 0;border-bottom:2px solid var(--ink)}td{padding:10px 0;padding-inline-end:14px;border-bottom:1px solid var(--line);vertical-align:top}
+td .t{font-size:19px;font-weight:700;line-height:1.3;text-decoration:none}td .t+span{display:block;color:var(--soft);line-height:1.4}#pt td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+#who{background:var(--tint2);padding:18px 20px;border-radius:4px;margin-bottom:18px}#who h2{margin:0;font-size:29px;line-height:1.15}#who p{margin:6px 0 0}
+.heads{columns:3 260px;column-gap:36px}.heads a{display:flex;gap:10px;break-inside:avoid;padding:7px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}.heads a:hover{color:var(--act)}.heads b{font-weight:400;flex:1}.heads i{font-style:normal;color:var(--soft);font-variant-numeric:tabular-nums}.heads small{display:block;color:var(--soft);font-size:15px}
+.az{display:flex;flex-wrap:wrap;gap:2px;margin-block:8px 14px}.az button{min-width:38px;min-height:40px;border:0;border-radius:4px;background:none;color:var(--act)}.az button[aria-pressed=true]{background:var(--act);color:var(--on)}
+#map{display:block;width:100%;height:min(66vh,620px);background:var(--tint);border-radius:4px;cursor:grab;touch-action:none}#map circle{cursor:pointer}.mz{display:flex;gap:8px;flex-wrap:wrap;margin-block:10px}
+.rec{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px}.rec h2{font-size:clamp(30px,4.5vw,44px);line-height:1.1;margin:10px 0 0}.rec .ar{font-size:1.1em;display:block}.rec dl{display:grid;grid-template-columns:150px minmax(0,1fr);margin:20px 0 0}.rec dt,.rec dd{margin:0;padding-block:10px;border-top:1px solid var(--line)}.rec dt{color:var(--soft)}.rec dd{overflow-wrap:anywhere}.rec aside{background:var(--tint2);padding:18px 20px;border-radius:4px;align-self:start}.rec aside h3{margin:0 0 6px;font-size:20px}.rec aside ul{list-style:none;margin:0 0 18px;padding:0}.rec aside li{padding-block:5px}
+#more{margin-top:18px}
+.fl-bar{display:flex;flex-wrap:wrap;gap:8px;margin-block:6px 18px}
+.fl h2{font-size:30px;margin:28px 0 4px;padding-top:10px;border-top:3px solid var(--ink)}
+.fl section{content-visibility:auto;contain-intrinsic-size:auto 1600px}
+.fl h3{font-size:19px;margin:16px 0 2px}.fl h3 small{font-weight:400;color:var(--soft);font-size:15px}.fl p{margin:0;line-height:1.7}.fl p a{text-decoration:none}.fl p a:hover{text-decoration:underline}.fl p span{color:var(--soft)}
+.abt{width:100%}.abt td:first-child{white-space:nowrap;font-weight:700;padding-inline-end:20px}.abt td:last-child{text-align:end;white-space:nowrap}
+.p.ab{margin:0}.prose .ab{display:flex;gap:14px;margin:0;padding-block:6px;border-bottom:1px solid var(--line)}.prose .ab b{min-width:4em}
+footer{border-top:1px solid var(--line);padding-block:18px 40px}footer p{max-width:70ch;margin:0 0 8px}
+@media(max-width:820px){.two,.rec{grid-template-columns:minmax(0,1fr);gap:18px}.rec dl{grid-template-columns:110px minmax(0,1fr)}}
+@media(max-width:600px){#yrs{height:100px}#pt thead{display:none}#pt tr{display:grid;grid-template-columns:72px minmax(0,1fr);padding-block:10px;border-bottom:1px solid var(--line)}#pt td{border:0;padding:1px 0;grid-column:2}#pt td:first-child{grid-column:1;grid-row:1/5}}
+</style>
+<div id="app" hidden>
+<div id="chips"></div>
+<section id="vP"><div id="who" hidden></div><div class="two"><aside><details id="fd" open><summary data-t="filters">Filters</summary><div id="facets"></div></details></aside><div><div class="bar"><h2 id="cnt" aria-live="polite"></h2><label for="sort" data-t="order">Order</label><select id="sort"></select></div><div id="rows"></div><button class="btn" id="more"></button></div></div></section>
+<section id="vH" hidden><div class="bar"><h2 id="hcnt"></h2><label for="hs" data-t="order">Order</label><select id="hs"></select></div><div class="az" id="az"></div><div class="heads" id="heads"></div></section>
+<section id="vM" hidden><div class="bar"><h2 id="mcnt"></h2></div><div class="mz" id="mz"></div><svg id="map" role="img" aria-label="Map of places of publication"></svg><p class="sm" id="mnote"></p></section>
+<section id="vF" hidden class="fl"></section>
+<section id="vR" hidden></section>
+</div></main>
+<footer><div class="in sm"><p id="v20" class="v20"></p><p data-t="foot"></p><p id="bd"></p></div></footer>
 <script>
-window.onload = function(){
-  var anchors = document.getElementById("dFront").getElementsByTagName("a");
-  for (var i=0; i<anchors.length; i++){
-    anchors[i].setAttribute("target", "_blank");
-  }
+{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const S={en:{sub2:'A Chronology of Arabic Periodicals (1800–1929)',ph:'Title, editor, place or year',clear:'Clear',from:'First issue from',to:'to',drag:'Drag across the bars to choose years.',filters:'Filters',order:'Order',P:'Periodicals',p:'People',l:'Places',o:'Organizations',h:'Libraries',M:'Map',F:'Full lists',year:'First issue',title:'Title',place:'Place',ppl:'Editors, owners, publishers',last:'Last issue',com:'Comments',src:'Source',hold:'Holdings',best:'Best match',old:'Oldest first',new:'Newest first',az:'Title A–Z',name:'Name',many:'Most periodicals',more:'Show more',lang:'Other language or script',online:'Has an online link',any:'Availability',held:'Holdings recorded',all:'All',none:'Nothing matches. Remove a filter or try a shorter word.',n:n=>n.toLocaleString('en')+(n==1?' periodical':' periodicals'),back:'Back to results',also:'Also written',cite:'Copy reference',ok:'Copied',bad:'Copy failed; select the text instead',same:'Same title, other entries',id:'Entry',world:'World',east:'Eastern Mediterranean',egypt:'Egypt',amer:'Americas',asia:'South and Southeast Asia',zin:'Zoom in',zout:'Zoom out',seeall:'All',nomap:n=>n+' places have missing or doubtful coordinates and are not shown.',bef:'before 1860',foot:'Data: Adam Mestyan, Till Grallert and contributors, CC BY-NC 4.0. Built from the Project Jarāʾid TEI master file.',upd:'Data last updated',old:'The 2020 version of the site',oldl:['Home','Chronology','Indexes'],
+menu:['Home','Indexes','Visualizations','Abbreviations','Bibliography','Remarks','Copyright'],start:'Start here',lede:'A searchable record of Arabic periodicals published between 1799 and 1929: dates, places, editors, holding institutions and titles in Arabic and Latin script.',kP:'periodicals',kl:'places of publication',kp:'editors, owners and publishers',kh:'holding institutions',go:['Search the periodicals','Browse places','See the map'],how:'How to use it',hows:['Type a title, name, place or year in the search box of the Indexes. Arabic and Latin script both work, with or without diacritics.','Drag across the yearly bars to limit the years, then narrow by place, library or language.','Open a person, place, organization or library to see all its periodicals in order.','Open any title for its full entry, including holdings, sources and a reference to copy.','Full lists shows every index on one page, as on the previous site.'],cap:'Masthead of al-Quds (Jerusalem), issue 2, from the background of the previous Jarāʾid site.',intro:'Introduction',introh:'Click to read the aims, scope, definitions and sources of the chronology',fullh:'All indexes on one page',fulln:'Every heading with every periodical it covers. Search and filters do not apply here.',abbr:'Abbreviations of collections and libraries',code:'Code',lib:'Library',cnt:'Periodicals',legend:'Abbreviations of sources',links:'Online collections',vizh:'Visualizations',viz:'This page is reserved for the visualizations that will be added later. Until then, the map in the Indexes shows where the periodicals were published, and the bar chart above the search shows how many began each year.',vizgo:'Open the map',cop:'Copyright',cite2:'Reference',mt:'',rnote:'This text describes the 2020 remaking of the website by Mestyan, Grallert, and Cayless. The present website, based on that original one, using the same data source of a TEI master file, was created by Claude (Opus 5.5) in December 2026 through the instructions of Adam Mestyan.'},
+ar:{sub2:'تسلسل زمني للدوريات العربية (1800–1929)',ph:'عنوان أو محرر أو مكان أو سنة',clear:'مسح',from:'صدور العدد الأول من',to:'إلى',drag:'اسحب فوق الأعمدة لاختيار السنوات.',filters:'تصفية',order:'الترتيب',P:'الدوريات',p:'الأشخاص',l:'الأماكن',o:'المؤسسات',h:'المكتبات',M:'الخريطة',F:'القوائم الكاملة',year:'العدد الأول',title:'العنوان',place:'المكان',ppl:'المحررون والمالكون والناشرون',last:'العدد الأخير',com:'ملاحظات',src:'المصدر',hold:'المقتنيات',best:'الأقرب إلى البحث',old:'الأقدم أولًا',new:'الأحدث أولًا',az:'العنوان أبجديًا',name:'الاسم',many:'الأكثر دوريات',more:'عرض المزيد',lang:'لغة أو كتابة أخرى',online:'له رابط على الشبكة',any:'الإتاحة',held:'له مقتنيات مسجلة',all:'الكل',none:'لا توجد نتائج. احذف أحد الشروط أو جرّب كلمة أقصر.',n:n=>'الدوريات: '+n.toLocaleString('en'),back:'العودة إلى النتائج',also:'يُكتب أيضًا',cite:'نسخ المرجع',ok:'تم النسخ',bad:'تعذّر النسخ',same:'العنوان نفسه في مواد أخرى',id:'المادة',world:'العالم',east:'شرق المتوسط',egypt:'مصر',amer:'الأمريكتان',asia:'جنوب آسيا وجنوب شرقها',zin:'تكبير',zout:'تصغير',seeall:'الكل',nomap:n=>'أماكن إحداثياتها ناقصة أو مشكوك فيها ولا تظهر على الخريطة: '+n,bef:'قبل 1860',foot:'البيانات: آدم مستيان وتيل غرالرت والمشاركون، CC BY-NC 4.0. مبني على الملف الأصلي لمشروع جرائد بصيغة TEI.',upd:'آخر تحديث للبيانات',old:'نسخة 2020 من الموقع',oldl:['الرئيسية','التسلسل الزمني','الفهارس'],
+menu:['الرئيسية','الفهارس','التصورات المرئية','الاختصارات','المراجع','ملاحظات','حقوق النشر'],start:'ابدأ من هنا',lede:'سجلّ قابل للبحث للدوريات العربية الصادرة بين 1799 و1929: تواريخ الصدور وأماكن النشر والمحررون والمؤسسات الحافظة، والعناوين بالحرفين العربي واللاتيني.',kP:'دورية',kl:'مكان نشر',kp:'محررًا ومالكًا وناشرًا',kh:'مؤسسة حافظة',go:['ابحث في الدوريات','تصفّح الأماكن','اعرض الخريطة'],how:'كيفية الاستخدام',hows:['اكتب عنوانًا أو اسمًا أو مكانًا أو سنة في مربع البحث في صفحة الفهارس. يعمل البحث بالحرفين العربي واللاتيني، مع علامات التشكيل أو بدونها.','اسحب فوق أعمدة السنوات لتحديد الفترة، ثم ضيّق النتائج بحسب المكان أو المكتبة أو اللغة.','افتح شخصًا أو مكانًا أو مؤسسة أو مكتبة لترى دورياتها كلها مرتبة زمنيًا.','افتح أي عنوان لترى مادته كاملة، بما في ذلك المقتنيات والمصادر ومرجعًا جاهزًا للنسخ.','تعرض «القوائم الكاملة» كل الفهارس في صفحة واحدة، كما في الموقع السابق.'],cap:'ترويسة جريدة القدس (القدس)، العدد الثاني، من خلفية موقع جرائد السابق.',intro:'المقدمة',introh:'انقر لقراءة أهداف التسلسل الزمني ونطاقه وتعريفاته ومصادره',fullh:'كل الفهارس في صفحة واحدة',fulln:'كل مدخل مع كل الدوريات المرتبطة به. لا ينطبق البحث ولا التصفية هنا.',abbr:'اختصارات المجموعات والمكتبات',code:'الرمز',lib:'المكتبة',cnt:'الدوريات',legend:'اختصارات المصادر',links:'مجموعات على الشبكة',vizh:'التصورات المرئية',viz:'هذه الصفحة مخصصة للتصورات المرئية التي ستضاف لاحقًا. وحتى ذلك الحين، تبيّن الخريطة في صفحة الفهارس أماكن صدور الدوريات، ويبيّن مخطط الأعمدة فوق البحث عدد الدوريات التي بدأت كل سنة.',vizgo:'افتح الخريطة',cop:'حقوق النشر',cite2:'الإحالة',rnote:'يصف هذا النص إعادة بناء الموقع سنة 2020 على يد مستيان وغرالرت وكايليس. أمّا الموقع الحالي، المبني على ذلك الموقع الأصلي والمعتمد على مصدر البيانات نفسه، أي الملف الأصلي بصيغة TEI، فقد أنشأه <bdi dir="ltr">Claude (Opus 5.5)</bdi> في ديسمبر 2026 بتوجيهات من آدم مستيان.',mt:'أسماء المكتبات والمراجع أدناه بالحروف اللاتينية كما في الملف الأصلي.'}};
+const LG={French:'الفرنسية','Judeo-Arabic':'العربية اليهودية','Ottoman Turkish':'التركية العثمانية','Colloquial Arabic':'العامية',English:'الإنجليزية',Persian:'الفارسية',Armenian:'الأرمنية',Coptic:'القبطية',Italian:'الإيطالية',Hebrew:'العبرية',Portuguese:'البرتغالية',Greek:'اليونانية',Syriac:'السريانية',Malay:'الملايوية','Hadrami dialect':'اللهجة الحضرمية'};
+const KW={p:'pers',l:'place',o:'org',h:'lib'},FK={p:'p',l:'l',o:'o',h:'b',g:'g'};
+const PG=['home','indexes','visualizations','abbreviations','bibliography','remarks','copyright'];
+let R=[],N={},C={},land='',L='en',T=S.en,view='P',lim=50,st=fresh(),hk='p',letter='',res=[],vb=null,preset='east',from='periodicals',page='home',ready=null,fullC={};
+function fresh(){return{q:'',y0:0,y1:0,p:[],l:[],o:[],h:[],g:[],w:0,b:0,s:''}}
+const lat=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[ʿʾ‘’'`ʻʼ]/g,'').toLowerCase().replace(/ı/g,'i');
+const arb=s=>s.replace(/[\u064b-\u065f\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/[ىی]/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/ک/g,'ك').replace(/(^|\s)ال(?=\S{2})/g,'$1');
+const norm=s=>arb(lat(s)).replace(/[^\p{L}\p{N}]+/gu,' ').replace(/\b(al|el|l)(?= )/g,' ').replace(/ +/g,' ').trim();
+const nm=(k,i)=>{const d=N[k+i];return d?(L=='ar'&&d.a)||d.n:i};
+const ttl=r=>L=='ar'&&r.a?r.a:r.t;const skey=s=>norm(s);const url=u=>/^https?:/.test(u)?u:'';
+const seg=a=>a.map(s=>typeof s=='string'?E(s):s[1][0]=='#'?`<a href="${E(s[1].replace('#t1r','#t'))}">${E(s[0])}</a>`:url(s[1])?`<a href="${E(s[1])}" target="_blank" rel="noopener">${E(s[0])}</a>`:E(s[0])).join('');
+function prep(){for(const r of R){r._t=' '+norm(r.t+' '+(r.a||''));const a=[r.P,r.Q,r.L,r.M,r.d,r.e,...(r.g||[])];for(const k of'plo')for(const i of r[k]||[]){const d=N[k+i];a.push(d.n,d.a,...(d.x||[]))}for(const b of r.b||[])a.push(N['h'+b].n);r._h=r._t+' '+norm(a.filter(Boolean).join(' '))+' t1r'+r.i;r._c=' '+norm([r.c,r.s].flat(9).filter(Boolean).join(' '))}for(const k in N){const d=N[k];d._h=' '+norm([d.n,d.a,d.e,...(d.x||[])].filter(Boolean).join(' '))}}
+const words=q=>norm(q).split(' ').filter(Boolean);
+function pass(r,skip,w){if(skip!='y'){if(st.y0&&r.y<st.y0)return 0;if(st.y1&&r.y>st.y1)return 0}
+for(const f in FK)if(f!=skip&&st[f].length&&!st[f].some(v=>(r[FK[f]]||[]).includes(v)))return 0;
+if(skip!='a'){if(st.w&&!r.w)return 0;if(st.b&&!r.b)return 0}
+let sc=1;for(const x of w){if(r._t.includes(' '+x))sc+=9;else if(r._t.includes(x))sc+=5;else if(r._h.includes(' '+x))sc+=3;else if(r._h.includes(x))sc+=2;else if(r._c.includes(' '+x))sc+=1;else return 0}
+if(w.length&&r._t.includes(' '+w.join(' ')))sc+=12;if(w.length&&(norm(r.t)==w.join(' ')||norm(r.a||'')==w.join(' ')))sc+=20;return sc}
+function run(){const w=words(st.q);res=[];for(const r of R){const s=pass(r,'',w);if(s)res.push([s,r])}
+const o=st.s||(w.length?'best':'old'),d=(a,b)=>a.k<b.k?-1:a.k>b.k?1:a.i-b.i;
+res.sort((a,b)=>o=='best'?b[0]-a[0]||d(a[1],b[1]):o=='new'?d(b[1],a[1]):o=='az'?skey(ttl(a[1])).localeCompare(skey(ttl(b[1])),L)||d(a[1],b[1]):d(a[1],b[1]));res=res.map(x=>x[1])}
+function facet(f,n){const c={},w=words(st.q);for(const r of R)if(pass(r,f,w))for(const v of r[FK[f]]||[])c[v]=(c[v]||0)+1;for(const v of st[f])c[v]??=0;
+const a=Object.entries(c).sort((a,b)=>st[f].includes(b[0])-st[f].includes(a[0])||b[1]-a[1]).slice(0,n);
+return a.map(([v,k])=>`<button class="fx" data-f="${f}" data-v="${E(v)}" aria-pressed="${st[f].includes(v)}"><span title="${f=='h'?E(N['h'+v].e):''}">${E(f=='g'?(L=='ar'?LG[v]:v):nm(f,v))}</span><span>${k.toLocaleString('en')}</span></button>`).join('')}
+const sep=()=>L=='ar'?'، ':', ';
+function rowsHTML(a){return `<table id="pt"><thead><tr><th>${T.year}</th><th>${T.title}</th><th>${T.place}</th><th>${T.ppl}</th></tr></thead><tbody>`+a.map(r=>`<tr><td>${E(r.d)}</td><td><a class="t" href="#t${r.i}" ${L=='ar'&&r.a?'lang="ar" dir="rtl"':'dir="ltr"'}>${E(ttl(r))}</a><span ${L=='ar'?'dir="ltr" lang="en"':'lang="ar" dir="rtl"'} style="text-align:${L=='ar'?'right':'left'}">${E(L=='ar'?(r.a?r.t:''):r.a||'')}</span></td><td>${(r.l||[]).map(i=>`<a href="#place-${i}">${E(nm('l',i))}</a>`).join(sep())||E(r.L)}</td><td>${E(L=='ar'&&r.Q||r.P||'')}</td></tr>`).join('')+'</tbody></table>'}
+function chips(){const c=[];if(st.q)c.push(['q','',`“${st.q}”`]);if(st.y0||st.y1)c.push(['y','',(st.y0||1799)+'–'+(st.y1||1929)]);for(const f in FK)for(const v of st[f])c.push([f,v,f=='g'?(L=='ar'?LG[v]:v):nm(f,v)]);if(st.w)c.push(['w','',T.online]);if(st.b)c.push(['b','',T.held]);
+$('chips').innerHTML=c.map(([f,v,t])=>`<button data-x="${f}" data-v="${E(v)}">${E(t)} ×</button>`).join('')}
+function who(){const one=['p','l','o','h'].flatMap(f=>st[f].map(v=>[f,v])),w=$('who');w.hidden=one.length!=1;if(w.hidden)return;const[f,v]=one[0],d=N[f+v],o=L=='ar'?(d.a?d.n:''):d.a||'';
+w.innerHTML=`<h2>${E(nm(f,v))}</h2>`+(o?`<p lang="${L=='ar'?'en':'ar'}">${E(o)}</p>`:'')+(d.e?`<p>${E(d.e)}</p>`:'')+(d.v?`<p class="sm">${T.also}: ${E(d.v.join('; '))}</p>`:'')+(d.V||d.G?`<p class="sm">`+(d.V?`<a href="https://viaf.org/viaf/${E(d.V)}" target="_blank" rel="noopener">VIAF</a> `:'')+(d.G&&f=='l'?`<a href="https://www.geonames.org/${E(d.G)}" target="_blank" rel="noopener">GeoNames</a>`:'')+'</p>':'')}
+function drawP(){who();$('cnt').textContent=T.n(res.length);$('sort').innerHTML=[...(st.q?['best']:[]),'old','new','az'].map(o=>`<option value="${o}">${T[o]}</option>`).join('');$('sort').value=st.s||(st.q?'best':'old');
+$('facets').innerHTML=[['l',8],['h',8],['g',6]].map(([f,n])=>`<div><h3>${f=='g'?T.lang:T[f]}</h3>${facet(f,n)}${f=='g'?'':`<a class="sm" href="#${f=='l'?'places':'libraries'}">${T.seeall}</a>`}</div>`).join('')+`<div><h3>${T.any}</h3><button class="fx" data-g="w" aria-pressed="${!!st.w}"><span>${T.online}</span></button><button class="fx" data-g="b" aria-pressed="${!!st.b}"><span>${T.held}</span></button></div>`;
+$('rows').innerHTML=res.length?rowsHTML(res.slice(0,lim)):`<p>${T.none}</p>`;$('more').hidden=res.length<=lim;$('more').textContent=T.more+' ('+(res.length-lim).toLocaleString('en')+')'}
+function years(){const s=$('yrs'),W=s.clientWidth,H=s.clientHeight;if(!W||!R.length)return;const a={},b={},w=words(st.q),y=r=>Math.max(1859,r.y);for(const r of R){a[y(r)]=(a[y(r)]||0)+1;if(pass(r,'y',w))b[y(r)]=(b[y(r)]||0)+1}
+const part=st.q||st.w||st.b||Object.keys(FK).some(f=>st[f].length),max=Math.max(...Object.values(part&&Object.keys(b).length?b:a)),bw=W/71,h=H-24,rt=L=='ar';let o='';
+for(let i=0;i<71;i++){const Y=1859+i,x=(rt?70-i:i)*bw,n=b[Y]||0,hh=n/max*(h-18),on=(!st.y0||Y>=st.y0||(Y==1859&&st.y0<1860))&&(!st.y1||Y<=st.y1);o+=`<rect x="${x}" y="0" width="${bw}" height="${H}" fill="transparent"><title>${Y==1859?T.bef:Y}: ${n}</title></rect><rect pointer-events="none" x="${x+bw*.1}" y="${h-hh}" width="${bw*.8}" height="${hh}" fill="var(${on?'--act':'--soft'})" opacity="${on?1:.35}"/>`;if(Y%10==0||Y==1929)if(!(Y==1920&&W<500))o+=`<text x="${Math.max(16,Math.min(W-16,x+bw/2))}" y="${H-6}" text-anchor="middle" font-size="14" fill="var(--ink)">${Y}</text>`}
+const pk=Object.entries(b).sort((p,q)=>q[1]-p[1])[0];if(pk&&pk[1]>1&&+pk[0]>1859){const i=pk[0]-1859,x=((rt?70-i:i)+.5)*bw;o+=`<text x="${Math.min(W-40,Math.max(40,x))}" y="${h-pk[1]/max*(h-18)-4}" text-anchor="middle" font-size="14" fill="var(--ink)">${pk[0]}: ${pk[1]}</text>`}
+s.innerHTML=o}
+function drawH(){const c={};for(const r of res)for(const i of r[FK[hk]]||[])c[i]=(c[i]||0)+1;const w=words(st.q);
+let a=Object.keys(c).map(i=>({i,n:nm(hk,i),c:c[i],d:N[hk+i]}));if(w.length){const m=a.filter(x=>w.every(q=>x.d._h.includes(q)));if(m.length)a=m}
+const so=$('hs').value||(hk=='p'?'name':'many');$('hs').innerHTML=`<option value="many">${T.many}</option><option value="name">${T.name}</option>`;$('hs').value=so;
+for(const x of a){x.s=skey(x.n);const m=x.s.match(/\p{L}/u);x.l=m?m[0].toUpperCase():'#'}const ls=[...new Set(a.map(x=>x.l))].sort((p,q)=>p.localeCompare(q,L));if(!ls.includes(letter))letter=so=='name'&&a.length>300?ls.find(l=>/[A-Zا-ي]/.test(l))||ls[0]:'';
+$('hcnt').textContent=T[hk]+' ('+a.length.toLocaleString('en')+')';$('az').hidden=so!='name'||a.length<60;$('az').innerHTML=(a.length<=300?['',...ls]:ls).map(l=>`<button data-l="${l}" aria-pressed="${l==letter}">${l||T.all}</button>`).join('');
+if(so=='name'){if(letter)a=a.filter(x=>x.l==letter);a.sort((p,q)=>p.s.localeCompare(q.s,L))}else a.sort((p,q)=>q.c-p.c||p.s.localeCompare(q.s,L)).splice(300);
+$('heads').innerHTML=a.map(x=>{const o=hk=='h'?x.d.e:L=='ar'?(x.d.a?x.d.n:''):x.d.a||'';return`<a href="#${KW[hk]}-${x.i}"><b>${E(x.n)}${o?`<small ${hk=='h'||L=='ar'?'dir="ltr"':'lang="ar"'} style="text-align:start">${E(o)}</small>`:''}</b><i>${x.c.toLocaleString('en')}</i></a>`}).join('')||`<p>${T.none}</p>`}
+const VB={world:[-128,-62,272,112],east:[22,-39,28,16],egypt:[28,-32,7,5],amer:[-125,-52,95,92],asia:[58,-38,66,48]};
+function drawM(){const s=$('map');$('mz').innerHTML=['east','egypt','world','amer','asia'].map(p=>`<button class="btn" data-p="${p}" aria-pressed="${preset==p}">${T[p]}</button>`).join('')+`<button class="btn" data-z=".6" aria-label="${T.zin}">+</button><button class="btn" data-z="1.6" aria-label="${T.zout}">−</button>`;
+vb??=[...VB.east];const W=s.clientWidth||900,H=s.clientHeight||500,cx=vb[0]+vb[2]/2,cy=vb[1]+vb[3]/2,f=1/Math.cos(Math.min(1.2,Math.abs(cy)*Math.PI/180)),kx=Math.max(vb[2]/W,vb[3]*f/H),ky=kx/f;
+s.setAttribute('viewBox',`0 0 ${W} ${H}`);const px=(x,y)=>[(x-cx)/kx+W/2,(y-cy)/ky+H/2];s._k=[kx,ky];
+const c={};for(const r of res)for(const i of r.l||[])c[i]=(c[i]||0)+1;let miss=0;const P=[];for(const i in c){const g=N['l'+i].g;if(!g){miss++;continue}const[x,y]=px(g[1],-g[0]);P.push({i,n:c[i],x,y,r:Math.max(4,Math.min(46,2.2*Math.sqrt(c[i])+2))})}P.sort((a,b)=>b.n-a.n);
+const boxes=P.slice(0,40).map(p=>[p.x-p.r*.7,p.y-p.r*.7,p.x+p.r*.7,p.y+p.r*.7]),lab=[];for(const p of P){if(p.x<0||p.y<0||p.x>W||p.y>H)continue;if(lab.length>26)break;const t=nm('l',p.i)+' '+p.n,w=t.length*8+6;for(const[x,an,q]of[[p.x+p.r+4,'start',0],[p.x-p.r-4,'end',-w]]){const b=[x+q,p.y-9,x+q+w,p.y+9];if(b[0]>2&&b[2]<W-2&&!boxes.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1])){boxes.push(b);lab.push(`<text x="${x}" y="${p.y+5}" direction="ltr" text-anchor="${an}" font-size="15">${E(nm('l',p.i))} ${p.n}</text>`);break}}}
+s.innerHTML=`<path d="${land}" transform="translate(${W/2-cx/kx} ${H/2-cy/ky}) scale(${1/kx} ${1/ky})" fill="var(--land)" stroke="var(--land)" stroke-width="1" vector-effect="non-scaling-stroke"/>`+P.map(p=>`<circle data-i="${p.i}" tabindex="${p.n>9?0:-1}" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${p.r.toFixed(1)}" fill="var(--act)" fill-opacity=".55" stroke="var(--act)"><title>${E(nm('l',p.i))}: ${p.n}</title></circle>`).join('')+`<g fill="var(--ink)" pointer-events="none" stroke="var(--land)" stroke-width="3" paint-order="stroke">${lab.join('')}</g>`;
+$('mcnt').textContent=T.n(res.length)+sep()+Object.keys(c).length+' '+T.l.toLowerCase();$('mnote').textContent=miss?T.nomap(miss):''}
+function drawR(i){const r=R.find(x=>x.i==i),v=$('vR');if(!r){location.hash='periodicals';return}const row=(a,b)=>b?`<dt>${a}</dt><dd>${b}</dd>`:'',same=R.filter(x=>x!=r&&norm(x.t)==norm(r.t)).sort((a,b)=>a.y-b.y);
+const two=(a,b)=>L=='ar'&&b?`<span>${E(b)}</span><br><span dir="ltr" class="sm">${E(a)}</span>`:E(a)+(b?`<br><span lang="ar" dir="rtl">${E(b)}</span>`:'');
+const en=['p','o','l','h'].map(k=>{const a=r[FK[k]]||[];return a.length?`<h3>${T[k]}</h3><ul>${a.map(x=>`<li><a href="#${KW[k]}-${x}">${E(k=='h'?N['h'+x].e:nm(k,x))}</a></li>`).join('')}</ul>`:''}).join('');
+v.innerHTML=`<a href="#${from}">${T.back}</a><div class="rec"><div><h2>${E(ttl(r))}${L=='ar'?(r.a?`<span class="ar" dir="ltr" lang="en" style="font-size:.6em">${E(r.t)}</span>`:''):r.a?`<span class="ar" lang="ar" dir="rtl" style="text-align:left">${E(r.a)}</span>`:''}</h2><dl>${row(T.year,'<span dir="ltr">'+E((r.m?r.m+' ':'')+r.d)+'</span>')+row(T.last,r.e?`<span dir="ltr">${E(r.e)}</span>`:'')+row(T.place,two(r.L||'',r.M))+row(T.ppl,r.P?two(r.P,r.Q):'')+row(T.com,r.c?`<span dir="ltr">${seg(r.c)}</span>`:'')+row(T.hold,r.h?`<span dir="ltr">${seg(r.h)}</span>`:'')+row(T.src,r.s?`<span dir="ltr">${seg(r.s)}</span>`:'')+row(T.id,'t1r'+r.i)}</dl><p class="bar" style="margin-top:20px"><button class="btn" id="cite">${T.cite}</button></p></div><aside>${en}${same.length?`<h3>${T.same}</h3><ul>${same.slice(0,25).map(x=>`<li><a href="#t${x.i}">${E(ttl(x))}</a>, ${E(L=='ar'&&x.M||x.L||'')}, ${E(x.d)}</li>`).join('')}</ul>`:''}</aside></div>`;
+$('cite').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(`“${r.t}” (${r.d}), entry t1r${r.i}, in Adam Mestyan, Till Grallert, et al., Jarāʾid: A Chronology of Arabic Periodicals (1800–1929), https://projectjaraid.github.io/pages/chrono.html#t1r${r.i}`);b.textContent=T.ok}catch{b.textContent=T.bad}}}
+function drawF(){if(fullC[L]){$('vF').innerHTML=fullC[L];return}const yr=r=>`<span dir="ltr">(${E(r.d)})</span>`,cat=[['h','libraries-full'],['l','places-full'],['p','people-full'],['o','organizations-full']];
+const by={};for(const[k]of cat){by[k]={};for(const r of R)for(const i of r[FK[k]]||[])(by[k][i]??=[]).push(r)}
+let o=`<div class="bar"><h2>${T.fullh}</h2></div><p class="sm">${T.fulln}</p><div class="fl-bar">`+cat.map(([k,id])=>`<a class="btn" href="#full" data-j="${id}">${T[k]} (${Object.keys(by[k]).length.toLocaleString('en')})</a>`).join('')+'</div>';
+for(const[k,id]of cat){const hs=Object.keys(by[k]).map(i=>({i,n:k=='h'?N['h'+i].n:nm(k,i)})).sort((a,b)=>skey(a.n).localeCompare(skey(b.n),L));
+o+=`<h2 id="${id}">${T[k]}</h2>`+hs.map(x=>{const d=N[k+x.i],alt=k=='h'?d.e:L=='ar'?(d.a?d.n:''):d.a||'',rs=by[k][x.i].sort((a,b)=>a.k<b.k?-1:a.k>b.k?1:a.i-b.i);
+return`<section><h3><a href="#${KW[k]}-${x.i}">${E(x.n)}</a> ${alt?`<small>${E(alt)}</small>`:''} <small>· ${rs.length}</small></h3><p>${rs.map(r=>`<a href="#t${r.i}">${E(ttl(r))}</a> ${yr(r)}`).join(L=='ar'?'، ':' · ')}</p></section>`}).join('')}
+fullC[L]=o;$('vF').innerHTML=o}
+$('vF').onclick=e=>{const a=e.target.closest('[data-j]');if(a){e.preventDefault();$(a.dataset.j)?.scrollIntoView()}};
+const TAB=[['P','periodicals'],['p','people'],['l','places'],['o','organizations'],['h','libraries'],['M','map'],['F','full']];
+function draw(){run();const cur=view=='H'?hk:view=='R'?'':view;$('nav').innerHTML=TAB.map(([k,h])=>`<a href="#${h}" ${cur==k?'aria-current="page"':''}>${T[k]}</a>`).join('');for(const v of'PHMRF')$('v'+v).hidden=v!=view;$('tools').hidden=view=='F'||view=='R';$('chips').hidden=view=='R'||view=='F';chips();years();if(view=='P')drawP();if(view=='H')drawH();if(view=='M')drawM();if(view=='F')drawF();self.claude?.hot?.snapshot(()=>({st,L}))}
+/* site pages */
+const cnt=k=>new Set(R.flatMap(r=>r[k]||[])).size;
+function home(){const c=C[L],k=[[R.length,T.kP],[cnt('l'),T.kl],[cnt('p'),T.kp],[cnt('b'),T.kh]];
+$('pgHome').innerHTML=`<div class="hero"><div><h2>${T.start}</h2><p class="lede">${T.lede}</p><div class="big">${k.map(([n,t])=>`<div><b>${R.length?n.toLocaleString('en'):'…'}</b><span>${t}</span></div>`).join('')}</div><div class="cta"><a class="btn on" href="#periodicals">${T.go[0]}</a><a class="btn" href="#places">${T.go[1]}</a><a class="btn" href="#map">${T.go[2]}</a></div></div></div>
+<div class="how"><h3>${T.how}</h3><ol>${T.hows.map(x=>`<li>${x}</li>`).join('')}</ol></div>
+<div class="cred"><h2>${L=='ar'?'جرائد':'Jarāʾid'}</h2><h3>${L=='ar'?'تسلسل زمني للدوريات العربية (1800–1929): أداة بحثية':'A Chronology of Arabic Periodicals (1800–1929): A Research Tool'}</h3>${c.credits}${c.copyright}</div>
+<details class="prose intro"><summary><h2>${T.intro}</h2><span>${T.introh}</span></summary>${c.intro}${L=='ar'&&c.mtnote?`<p class="note">${E(c.mtnote)}</p>`:''}</details>`}
+function pageHTML(p){const c=C[L],e=C.en,mt=T.mt?`<p class="note">${T.mt}</p>`:'';
+if(p=='abbreviations'){const n={};for(const r of R)for(const b of r.b||[])n[b]=(n[b]||0)+1;const hs=Object.keys(N).filter(k=>k[0]=='h').map(k=>N[k]);
+return`<h2>${T.abbr}</h2>${mt}<table class="abt"><thead><tr><th>${T.code}</th><th>${T.lib}</th><th>${T.cnt}</th></tr></thead><tbody>${hs.map(d=>`<tr><td>${E(d.n)}</td><td dir="ltr" style="text-align:start">${E(d.e)}</td><td>${n[d.id.slice(1)]?`<a href="#lib-${E(d.id.slice(1))}">${n[d.id.slice(1)]}</a>`:'0'}</td></tr>`).join('')}</tbody></table><h3>${T.legend}</h3><div dir="ltr">${e.legend}</div><h3>${T.links}</h3><div dir="ltr">${e.links}</div>`}
+if(p=='visualizations')return`<h2>${T.vizh}</h2><p>${T.viz}</p><p><a class="btn" href="#map">${T.vizgo}</a></p>`;
+if(p=='bibliography')return(L=='ar'?`<h2>المراجع والمصادر</h2>${mt}<div dir="ltr">${e.biblio.replace(/^<h2>.*?<\/h2>/,'')}</div>`:e.biblio);
+if(p=='remarks')return`<p class="rnote">${T.rnote}</p>`+c.remarks;
+if(p=='copyright')return`<h2>${T.cop}</h2>${c.copyright}<h3>${T.cite2}</h3>${(c.intro.match(/<section[^>]*>(?:(?!<section).)*?(Zenodo|zenodo)(?:(?!<section).)*?<\/section>/s)||[''])[0].replace(/<h3>.*?<\/h3>/,'').replace(/<\/?section[^>]*>/g,'')}`}
+function route(){const h=location.hash.slice(1)||'home',idx=/^(indexes|periodicals|people|places|organizations|libraries|map|full|t\d+|(pers|place|org|lib)-\w+)$/.test(h);page=idx?'indexes':PG.includes(h)?h:'home';
+$('menu').innerHTML=PG.map((p,i)=>`<a href="#${p}" ${p==page?'aria-current="page"':''}>${T.menu[i]}</a>`).join('');
+$('pgHome').hidden=page!='home';$('pgPage').hidden=page=='home'||page=='indexes';$('ih').hidden=$('app').hidden=page!='indexes';
+if(page=='home')home();else if(page!='indexes'){if(page=='abbreviations'&&!R.length){$('pgPage').innerHTML='<p>…</p>';ready?.then(route);return}$('pgPage').innerHTML=pageHTML(page)}
+if(page=='indexes'){if(!R.length){$('load').hidden=false;$('app').hidden=true;return}go(h)}else scrollTo(0,0)}
+function go(h){const m=h.match(/^t(\d+)$/),e=h.match(/^(pers|place|org|lib)-(\w+)$/);let top=1;
+if(m){view='R';draw();drawR(+m[1])}else{if(e){const k=Object.keys(KW).find(k=>KW[k]==e[1]);if(N[k+e[2]]&&!(st[k].length==1&&st[k][0]==e[2]&&from==h)){st=Object.assign(fresh(),{y0:st.y0,y1:st.y1});st[k]=[e[2]];sync()}view='P'}else{const t=TAB.find(x=>x[1]==h);if(t&&'PMF'.includes(t[0]))view=t[0];else if(t){view='H';if(hk!=t[0]){hk=t[0];letter='';$('hs').value=''}}else view='P';if(!t)top=0}
+from=h=='indexes'?'periodicals':h;lim=50;draw()}if(top&&(m||e||view=='F'))$('app').scrollIntoView()}
+function sync(){$('q').value=st.q;$('y0').value=st.y0||'';$('y1').value=st.y1||''}
+let META=null;fetch('data/meta.json').then(r=>r.ok?r.json():null).then(m=>{META=m;foot2()}).catch(()=>{});
+function foot2(){if(!T)return;const a=L=='ar'?['ar/index-2020.html','ar/index-2020.html','ar/pages/indexes.html']:['index-2020.html','pages/chrono.html','pages/indexes.html'];if(L=='ar')a[1]='pages/fihris.html';$('v20').innerHTML=T.old+': '+T.oldl.map((t,i)=>`<a href="${a[i]}">${t}</a>`).join(' · ');$('bd').textContent=META?.built?T.upd+': '+new Date(META.built+'T12:00').toLocaleDateString(L=='ar'?'ar-EG':'en-GB',{day:'numeric',month:'long',year:'numeric'})+(META.commit?' ('+META.commit+')':''):''}
+function lang(l){setTimeout(foot2);L=l;T=S[l];const d=document.documentElement;d.lang=l;d.dir=l=='ar'?'rtl':'ltr';$('ttl').textContent=l=='ar'?'جرائد':'Jarāʾid';$('lang').textContent=l=='ar'?'English':'العربية';$('lang').lang=l=='ar'?'en':'ar';for(const e of document.querySelectorAll('[data-t]'))e.textContent=T[e.dataset.t];$('q').placeholder=T.ph;document.title=l=='ar'?'جرائد':'Jarāʾid';letter='';route()}
+const upd=()=>{lim=50;letter='';if(view=='R'||view=='F'){history.pushState(null,'','#periodicals');view='P';from='periodicals'}draw()};
+let tm;$('q').oninput=e=>{clearTimeout(tm);tm=setTimeout(()=>{st.q=e.target.value.trim();st.s='';upd()},140)};
+for(const y of['y0','y1'])$(y).onchange=e=>{const v=+e.target.value;st[y]=v>=1799&&v<=1929?v:0;if(st.y0&&st.y1&&st.y0>st.y1)[st.y0,st.y1]=[st.y1,st.y0];sync();upd()};
+$('reset').onclick=()=>{st=fresh();sync();if(/-/.test(location.hash)){from='periodicals';history.pushState(null,'','#periodicals')}upd()};
+$('lang').onclick=()=>{lang(L=='ar'?'en':'ar');try{localStorage.jlang=L}catch{}};
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;const x=b.dataset.x;if(x=='q')st.q='';else if(x=='y')st.y0=st.y1=0;else if(x=='w'||x=='b')st[x]=0;else st[x]=st[x].filter(v=>v!=b.dataset.v);sync();upd()};
+$('facets').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.g)st[b.dataset.g]=st[b.dataset.g]?0:1;else{const f=b.dataset.f,v=b.dataset.v;st[f]=st[f].includes(v)?st[f].filter(x=>x!=v):[...st[f],v]}upd()};
+$('sort').onchange=e=>{st.s=e.target.value;draw()};$('hs').onchange=()=>{letter='';drawH()};$('az').onclick=e=>{const b=e.target.closest('button');if(b){letter=b.dataset.l;drawH()}};
+$('more').onclick=()=>{lim+=100;drawP()};
+let d0=null;const yat=e=>{const b=$('yrs').getBoundingClientRect();let i=Math.max(0,Math.min(70,Math.floor((e.clientX-b.left)/b.width*71)));return 1859+(L=='ar'?70-i:i)};
+$('yrs').onpointerdown=e=>{d0=yat(e);try{e.currentTarget.setPointerCapture(e.pointerId)}catch{}};$('yrs').onpointermove=e=>{if(d0==null)return;const y=yat(e);[st.y0,st.y1]=[Math.min(d0,y),Math.max(d0,y)];if(st.y0<1860)st.y0=1799;sync();years()};
+$('yrs').onpointerup=e=>{if(d0==null)return;const y=yat(e),a=Math.min(d0,y),b=Math.max(d0,y);d0=null;st.y0=a<1860?1799:a;st.y1=b;sync();upd()};$('yrs').onpointercancel=()=>{d0=null;st.y0=st.y1=0;sync();upd()};
+$('mz').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.p){preset=b.dataset.p;vb=[...VB[preset]]}else zoom(+b.dataset.z);drawM()};
+function zoom(z){const[x,y,w,h]=vb,nw=Math.max(1.2,Math.min(300,w*z));z=nw/w;preset='';vb=[x+w*(1-z)/2,y+h*(1-z)/2,nw,h*z]}
+let md=null,mv=0;$('map').onpointerdown=e=>{md=[e.clientX,e.clientY,vb[0],vb[1]];mv=0};self.addEventListener('pointermove',e=>{if(!md)return;const x=e.clientX-md[0],y=e.clientY-md[1];if(Math.abs(x)+Math.abs(y)>5)mv=1;if(mv){const k=$('map')._k;vb[0]=md[2]-x*k[0];vb[1]=md[3]-y*k[1];requestAnimationFrame(drawM)}});self.addEventListener('pointerup',()=>{md=null});
+const pick=e=>{const c=e.target.closest('circle');if(c&&!mv)location.hash='place-'+c.dataset.i};$('map').onclick=pick;$('map').onkeydown=e=>{if(e.key=='Enter')pick(e)};
+self.addEventListener('hashchange',route);const ro=new ResizeObserver(()=>{if(page=='indexes'){years();if(view=='M')drawM()}});ro.observe($('yrs'));if(innerWidth<821)$('fd').open=false;
+const get=async(u,f)=>{const r=await fetch(u);if(!r.ok)throw r.status;if(!f||!r.body)return r.json();const g=r.body.getReader(),a=[];let n=0;for(;;){const{done,value}=await g.read();if(done)break;a.push(value);n+=value.length;f(n)}return JSON.parse(await new Blob(a).text())};
+let l0='en';try{l0=localStorage.jlang||l0}catch{}
+const qs=new URLSearchParams(location.search).get('lang');if(qs=='ar'||qs=='en'){l0=qs;try{localStorage.jlang=qs}catch{}}
+get('data/content.json').then(c=>{C=c;lang(l0=='ar'?'ar':'en');
+ready=Promise.all([get('data/periodicals.json',n=>$('load').textContent=(L=='ar'?'جارٍ تحميل الدوريات… ':'Loading the periodicals… ')+Math.round(n/1024)+' KB'),get('data/names.json'),get('data/land.json')]).then(([a,b,c])=>{R=a;for(const x of b)N[x.id]=x;land=c[0];prep();$('load').hidden=true;
+const boot=d=>{if(d?.st){st=Object.assign(fresh(),d.st);sync()}route()};self.claude?.hot?.ready?self.claude.hot.ready(boot):boot({})})}).catch(e=>{$('load').hidden=false;$('load').textContent='The data files did not load. Reload the page to try again.';console.error(e)});
 }
 </script>
-<!-- <script>
-$(document).ready(function(){
-  $('#home a').attr('target', '_blank');
-});
-</script> -->
-
-<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
-
 </body>
 </html>
