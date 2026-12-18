@@ -36,6 +36,10 @@ html[dir=rtl] .rnote{font-style:normal}.rnote{background:var(--tint);border-inli
 #smap{display:block;width:100%;height:min(52vw,460px);background:var(--tint);border-radius:4px}#smap circle{cursor:pointer}#smap a:focus circle{stroke-width:3}
 .sfind{display:flex;gap:8px;margin:4px 0 14px;max-width:760px}.sfind input{flex:1;font:inherit;font-size:19px;padding:10px 14px;border:2px solid var(--ink);border-radius:4px;background:var(--bg);color:inherit}
 .smh{font-size:24px;margin:8px 0 2px}
+#pgPage.wide .hero{margin-inline:auto;text-align:center}#pgPage.wide .hero .lede{margin-inline:auto}
+#pgPage.wide .hero .big{max-width:640px;margin-inline:auto}.hero .sfind{margin-inline:auto}.hero .cta{justify-content:center}
+.smh,.smh+.sm{text-align:center}
+#pgPage.rem{margin-inline:auto}#pgPage.rem h2,#pgPage.rem h3,#pgPage.rem h4{text-align:center}#pgPage.rem .rnote{text-align:center}
 </style>
 </head>
 <body>
@@ -236,7 +240,7 @@ if(p=='copyright')return`<h2>${T.cop}</h2>${c.copyright}<h3>${T.cite2}</h3>${(c.
 function route(){const h=location.hash.slice(1)||'home',idx=/^(indexes|periodicals|people|places|organizations|libraries|map|full|t\d+|(pers|place|org|lib)-\w+)$/.test(h);page=idx?'indexes':PG.includes(h)?h:'home';
 $('menu').innerHTML=PG.map((p,i)=>`<a href="#${p}" ${p==page?'aria-current="page"':''}>${T.menu[i]}</a>`).join('');
 $('pgHome').hidden=page!='home';$('pgPage').hidden=page=='home'||page=='indexes';$('ih').hidden=$('app').hidden=page!='indexes';
-if(page=='home')home();else if(page!='indexes'){$('pgPage').classList.toggle('wide',page=='list'||page=='start');if((page=='abbreviations'||page=='list'||page=='start')&&!R.length){$('pgPage').innerHTML='<p>…</p>';ready?.then(route);return}$('pgPage').innerHTML=pageHTML(page);if(page=='start')startMap()}
+if(page=='home')home();else if(page!='indexes'){$('pgPage').classList.toggle('wide',page=='list'||page=='start');$('pgPage').classList.toggle('rem',page=='remarks');if((page=='abbreviations'||page=='list'||page=='start')&&!R.length){$('pgPage').innerHTML='<p>…</p>';ready?.then(route);return}$('pgPage').innerHTML=pageHTML(page);if(page=='start')startMap()}
 if(page=='indexes'){if(!R.length){$('load').hidden=false;$('app').hidden=true;return}go(h)}else scrollTo(0,0)}
 function go(h){const m=h.match(/^t(\d+)$/),e=h.match(/^(pers|place|org|lib)-(\w+)$/);let top=1;
 if(m){view='R';draw();drawR(+m[1])}else{if(e){const k=Object.keys(KW).find(k=>KW[k]==e[1]);if(N[k+e[2]]&&!(st[k].length==1&&st[k][0]==e[2]&&from==h)){st=Object.assign(fresh(),{y0:st.y0,y1:st.y1});st[k]=[e[2]];sync()}view='P'}else{const t=TAB.find(x=>x[1]==h);if(t&&'PMF'.includes(t[0]))view=t[0];else if(t){view='H';if(hk!=t[0]){hk=t[0];letter='';$('hs').value=''}}else view='P';if(!t)top=0}
